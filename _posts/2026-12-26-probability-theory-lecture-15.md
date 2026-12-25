@@ -248,6 +248,8 @@ Recall that $$S$$ is an at most countable set.
 A set $$C \subset S$$ is called <em>closed</em> if,
 once the chain enters $$C$$, it remains in $$C$$ almost surely, i.e.
 
+<div class="overflow-auto" markdown="1">
+
 $$
 \begin{equation}
 P(\xi_k \in S \setminus C \text{ for some } k \geq n
@@ -255,6 +257,8 @@ P(\xi_k \in S \setminus C \text{ for some } k \geq n
 \tag{5.45}
 \end{equation}
 $$
+
+</div>
 
 </li>
 

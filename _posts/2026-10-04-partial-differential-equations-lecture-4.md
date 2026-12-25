@@ -108,9 +108,13 @@ $$
 
 <strong>Step 1.</strong>  We even look for $$Q(x, t)$$ if the special form
 
+<div class="overflow-auto" markdown="1">
+
 $$
 Q(x, t) = g(p), \quad p = \frac{x}{\sqrt{4kt}}. \tag{$\ast$}
 $$
+
+</div>
 
 so that we can obtain a simpler formula for $$Q$$.
 
@@ -217,6 +221,8 @@ $$
 
 Therefore, we have
 
+<div class="overflow-auto" markdown="1">
+
 $$
 \begin{align*}
 \lim_{t \searrow 0} u(x, t)
@@ -226,6 +232,8 @@ $$
 &= \phi(x).
 \end{align*}
 $$
+
+</div>
 
 Note that we used the dominated convergence theorem in $$(\ast\ast)$$, and we get the pointwise convergence of the solution to the initial data.
 
@@ -261,7 +269,7 @@ $$\int_{-\infty}^{\infty} S(x, t) dx = 1$$ for all $$t > 0$$.
 
 <li markdown="1">
 
-$$\sup_{t > 0} \int_{-\infty}^{\infty} \vert S(x, t)\vert  dx < \infty$$.
+<span class="d-inline-block mw-100 overflow-auto align-middle">$$\sup_{t > 0} \int_{-\infty}^{\infty} \vert S(x, t)\vert  dx < \infty$$</span>.
 
 </li>
 

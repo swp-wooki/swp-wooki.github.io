@@ -86,6 +86,8 @@ $$
 
 Indeed,
 
+<div class="overflow-auto" markdown="1">
+
 $$
 \begin{align*}
 (\overline{u})_{r}
@@ -99,6 +101,8 @@ $$
 &= F(r) = r^2 \partial_{tt}(\overline{u}) \tag{$\ast\ast\ast$}
 \end{align*}
 $$
+
+</div>
 
 note that during the calculation, we used
 
@@ -118,7 +122,7 @@ note that during the calculation, we used
 
 <li style="list-style: none;" markdown="1">
 
-<strong>($$\ast\ast\ast$$)</strong>  $$\left(c^2r^2(\overline{u}_r)\right)_r = 2c^2r(\overline{u})_r + c^2r^2(\overline{u})_{rr}$$
+<strong>($$\ast\ast\ast$$)</strong>  <span class="d-inline-block mw-100 overflow-auto align-middle">$$\left(c^2r^2(\overline{u}_r)\right)_r = 2c^2r(\overline{u})_r + c^2r^2(\overline{u})_{rr}$$</span>
 
 </li>
 
@@ -290,7 +294,7 @@ $$
 u(x_0, y_0, t) = \frac{1}{2\pi c}\int\int_{D}\frac{\psi(x, y)}{\sqrt{c^2 t^2 - (x - x_0)^2 - (y - y_0)^2}} dx dy + \frac{\partial}{\partial t} \left(\phi\text{-term}\right)
 $$
 
-where $$D = \{(x, y) : (x - x_0)^2 + (y - y_0)^2 \leq c^2 t^2\}$$.
+where <span class="d-inline-block mw-100 overflow-auto align-middle">$$D = \{(x, y) : (x - x_0)^2 + (y - y_0)^2 \leq c^2 t^2\}$$</span>.
 
 ## Footnotes
 

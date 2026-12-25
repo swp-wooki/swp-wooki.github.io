@@ -165,6 +165,8 @@ Let $$E=E(x,t)$$ be the electric field created by charged particles $$(\ominus,\
 $$B=B(x,t)$$ be the magnetic field created by moving charged particles.
 In the absence of interference, they satisfy the homogeneous Maxwell equations:
 
+<div class="overflow-auto" markdown="1">
+
 $$
 \begin{align*}
 \frac{\partial E}{\partial t}&=c\nabla\times B, \tag{1}\\
@@ -173,6 +175,8 @@ $$
 \nabla\cdot B&=0. \tag{4}
 \end{align*}
 $$
+
+</div>
 
 Recall that
 
@@ -242,6 +246,8 @@ and similarly for $$B$$.
 
 In the presence of interference, the inhomogeneous Maxwell equations are
 
+<div class="overflow-auto" markdown="1">
+
 $$
 \begin{align*}
 \frac{\partial E}{\partial t}&=c\nabla\times B-4\pi J, \tag{1}\\
@@ -250,6 +256,8 @@ $$
 \nabla\cdot B&=0, \tag{4}
 \end{align*}
 $$
+
+</div>
 
 where $$J$$ is the current density and $$\rho$$ is the charge density.
 Then $$(E,B)$$ satisfies an inhomogeneous wave equation. Indeed,

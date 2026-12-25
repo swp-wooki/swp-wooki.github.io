@@ -194,7 +194,7 @@ Suppose that
 <li markdown="1">
 
 $$\phi$$ is $$C^1$$ and $$\nabla\phi$$ is bounded, i.e.,
-$$\displaystyle\sup_x\vert \partial_j\phi_i(x)\vert <\infty$$.
+<span class="d-inline-block mw-100 overflow-auto align-middle">$$\displaystyle\sup_x\vert \partial_j\phi_i(x)\vert <\infty$$</span>.
 
 </li>
 

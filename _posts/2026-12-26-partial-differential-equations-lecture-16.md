@@ -113,7 +113,7 @@ $$
 
 Here $$k\geq3$$, but actually $$k>5/2$$.
 The notation $$\partial^\alpha$$ denotes a partial derivative of order
-$$\vert \alpha\vert =k$$, with $$\alpha=(\alpha_1,\alpha_2,\alpha_3) \in(\mathbb N\cup\{0\})^3$$.
+$$\vert \alpha\vert =k$$, with <span class="d-inline-block mw-100 overflow-auto align-middle">$$\alpha=(\alpha_1,\alpha_2,\alpha_3) \in(\mathbb N\cup\{0\})^3$$</span>.
 One has the estimate
 
 $$

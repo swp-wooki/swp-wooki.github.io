@@ -369,11 +369,17 @@ Each $$x(t)$$ with $$x(0)$$ given is called a <strong>characteristic curve</stro
 
 **Example 1.**
 
+<div class="overflow-auto" markdown="1">
+
 $$
 \begin{equation}
 4u_x - 3u_y = 0
 \end{equation}
 $$
+
+</div>
+
+<div class="overflow-auto" markdown="1">
 
 $$
 \begin{equation}
@@ -383,11 +389,15 @@ $$
 
 </div>
 
+</div>
+
 <div class="real-analysis-proof" markdown="1">
 
 **Solution.**
 
 Regard $$(x, y)$$ as $$(x, t)$$, then we have
+
+<div class="overflow-auto" markdown="1">
 
 $$
 \begin{equation}
@@ -395,13 +405,21 @@ $$
 \end{equation}
 $$
 
+</div>
+
+<div class="overflow-auto" markdown="1">
+
 $$
 \begin{equation}
 u(t, 0) = t^3
 \end{equation}
 $$
 
+</div>
+
 Since the characteristic equation is given by
+
+<div class="overflow-auto" markdown="1">
 
 $$
 \begin{align}
@@ -411,7 +429,11 @@ $$
 \end{align}
 $$
 
+</div>
+
 Therefore, we have
+
+<div class="overflow-auto" markdown="1">
 
 $$
 \begin{align}
@@ -421,6 +443,8 @@ u(x, t)
 \end{align}
 $$
 
+</div>
+
 ∎
 
 </div>
@@ -429,11 +453,17 @@ $$
 
 **Example 2.**
 
+<div class="overflow-auto" markdown="1">
+
 $$
 \begin{equation}
 u_x + yu_y = 0
 \end{equation}
 $$
+
+</div>
+
+<div class="overflow-auto" markdown="1">
 
 $$
 \begin{equation}
@@ -443,11 +473,15 @@ $$
 
 </div>
 
+</div>
+
 <div class="real-analysis-proof" markdown="1">
 
 **Solution.**
 
 Regard $$(x, y) \longleftrightarrow (t, x)$$, then we get
+
+<div class="overflow-auto" markdown="1">
 
 $$
 \begin{equation}
@@ -455,13 +489,21 @@ u_t + xu_x = 0
 \end{equation}
 $$
 
+</div>
+
+<div class="overflow-auto" markdown="1">
+
 $$
 \begin{equation}
 u(x, 0) = f(x).
 \end{equation}
 $$
 
+</div>
+
 Then characteristic equation is given by
+
+<div class="overflow-auto" markdown="1">
 
 $$
 \begin{align}
@@ -470,6 +512,8 @@ $$
 &\implies x(0) = x(t)e^{-t}
 \end{align}
 $$
+
+</div>
 
 Therefore, we have
 

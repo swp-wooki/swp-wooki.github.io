@@ -62,6 +62,8 @@ and since each $$\xi_k^2 \in L^1$$, the sum is in $$L^1$$, so $$\xi_n^* \in L^2$
 
 Use Exercise 1.9, Proposition 4.1, Tonelli's theorem, and Cauchy-Schwarz inequality,
 
+<div class="overflow-auto" markdown="1">
+
 $$
 \begin{align*}
 E|\xi_n^*|^2
@@ -72,6 +74,8 @@ E|\xi_n^*|^2
 &= 2 E(\xi_n \xi_n^*) \leq 2 ||\xi_n||_2 ||\xi_n^*||_2 \tag{Cauchy-Schwarz}
 \end{align*}
 $$
+
+</div>
 
 Dividing by <sup id="note-ref-1"><a href="#note-1" aria-label="Footnote 1">1</a></sup> $$\Vert \xi_n^*\Vert _2$$ and taking square gives the result.
 

@@ -108,7 +108,7 @@ If $$\lambda = 0$$, $$X(x) = C + Dx$$, then $$C = D = 0$$ since $$X$$ is not tri
 
 <li markdown="1">
 
-If $$\lambda < 0$$, then $$X(x) = C e^{\sqrt{-\lambda} x} + D e^{-\sqrt{-\lambda} x}$$, and the boundary conditions imply $$C = D = 0$$.
+If $$\lambda < 0$$, then <span class="d-inline-block mw-100 overflow-auto align-middle">$$X(x) = C e^{\sqrt{-\lambda} x} + D e^{-\sqrt{-\lambda} x}$$</span>, and the boundary conditions imply $$C = D = 0$$.
 
 </li>
 

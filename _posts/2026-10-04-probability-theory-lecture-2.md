@@ -132,7 +132,7 @@ $$E(h(\xi)) = \int_{\mathbb{R}} h(x) dP_{\xi}(x)$$ for a continuous law
 
 <li markdown="1">
 
-$$E(h(\xi)) = \sum_{i=1}^{\infty} h(x_i) P\{ \xi = x_i \}$$ for a discrete law.
+<span class="d-inline-block mw-100 overflow-auto align-middle">$$E(h(\xi)) = \sum_{i=1}^{\infty} h(x_i) P\{ \xi = x_i \}$$</span> for a discrete law.
 
 </li>
 
@@ -363,7 +363,7 @@ $$
 
 <li id="note-1" markdown="1">
 
-Note that $$\int_{0}^{\eta}2t \mathbb{1}_{\{ \eta > t \}} dt \to \eta^2$$ and $$\int_{\eta}^{\infty}2t \mathbb{1}_{\{ \eta > t \}} dt \to 0$$ since $$\mathbb{1}_{\{ \eta > t \}}$$ is 1 when $$\eta > t$$ and 0 otherwise.
+Note that <span class="d-inline-block mw-100 overflow-auto align-middle">$$\int_{0}^{\eta}2t \mathbb{1}_{\{ \eta > t \}} dt \to \eta^2$$</span> and <span class="d-inline-block mw-100 overflow-auto align-middle">$$\int_{\eta}^{\infty}2t \mathbb{1}_{\{ \eta > t \}} dt \to 0$$</span> since $$\mathbb{1}_{\{ \eta > t \}}$$ is 1 when $$\eta > t$$ and 0 otherwise.
 
 <a href="#note-ref-1" aria-label="Back to reference 1">↩</a>
 

@@ -393,9 +393,13 @@ $$
 
 Then it is enough to show that
 
+<div class="overflow-auto" markdown="1">
+
 $$
 P\{\xi_n > t\} = e^{-\lambda t}  \sum_{k=0}^{n-1} \frac{(\lambda t)^k}{k!}. \tag{$\ast$}
 $$
+
+</div>
 
 Once we have proved this, we conclude
 

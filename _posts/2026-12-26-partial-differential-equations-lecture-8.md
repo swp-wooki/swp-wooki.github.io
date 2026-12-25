@@ -65,6 +65,8 @@ $$
 
 Therefore, we can get
 
+<div class="overflow-auto" markdown="1">
+
 $$
 \begin{align*}
 u(x_0, t_0)
@@ -74,6 +76,8 @@ u(x_0, t_0)
 &= \text{initial data} + \frac{1}{4\pi} \int\int\int_{\{|\xi-x_0 \leq ct\}} \frac{f(\xi, t - \frac{|\xi - x_0|}{c})}{|\xi - x_0|} d\xi \tag{$\ast\ast\ast$}.
 \end{align*}
 $$
+
+</div>
 
 Note the followings during the calculation:
 
@@ -217,7 +221,7 @@ $$
 
 **Remark.**
 
-If $$\phi$$ is integrable, that is, $$\int\int\int_{\mathbb{R}^3} \vert \phi(x)\vert  dx < \infty$$, then
+If $$\phi$$ is integrable, that is, <span class="d-inline-block mw-100 overflow-auto align-middle">$$\int\int\int_{\mathbb{R}^3} \vert \phi(x)\vert  dx < \infty$$</span>, then
 
 $$
 \sup_{x}|u(x, t)| \leq Ct^{-3/2}

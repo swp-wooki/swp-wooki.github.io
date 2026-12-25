@@ -27,7 +27,7 @@ last_updated: 2026-12-26
 **Definition 5.5.**
 
 A state $$i$$ is recurrent if
-$$P(\xi_n = i \text{ for some } n \geq 1 \mid \xi_0 = i) = 1$$;
+<span class="d-inline-block mw-100 overflow-auto align-middle">$$P(\xi_n = i \text{ for some } n \geq 1 \mid \xi_0 = i) = 1$$</span>;
 otherwise it is transient.
 
 </div>

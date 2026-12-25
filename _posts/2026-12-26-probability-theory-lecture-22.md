@@ -24,9 +24,13 @@ last_updated: 2026-12-26
 
 The motivation of this chapter is, we wish to solve the following stochastic differential equation:
 
+<div class="overflow-auto" markdown="1">
+
 $$
 dX(t) = X(t)dW(t) \tag{$\ast$}
 $$
+
+</div>
 
 Imagine that $$X(t)$$ represents the price of a asset at time $$t$$, and $$W(t)$$ is the Wiener process which gives the randomness to the price. If the equation has the form
 

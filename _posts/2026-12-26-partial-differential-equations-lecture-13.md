@@ -183,11 +183,15 @@ See Section 10.5 for the details concerning Bessel functions.
 
 For the angular factor, we require
 
+<div class="overflow-auto" markdown="1">
+
 $$
 Y(\theta,\phi)\text{ to have period }2\pi\text{ in }\phi,
 \qquad Y(\theta,\phi)\text{ to be finite at }\theta=0,\pi.
 \tag{$\ast$}
 $$
+
+</div>
 
 Solutions of
 
@@ -254,12 +258,16 @@ $$
 
 we obtain
 
+<div class="overflow-auto" markdown="1">
+
 $$
 \frac{d}{ds}\left[(1-s^2)\frac{dp}{ds}\right]
 +\left(\gamma-\frac{m^2}{1-s^2}\right)p=0,
 \qquad p(s)\text{ finite at }s=\pm1.
 \tag{$\ast\ast$}
 $$
+
+</div>
 
 This is the Legendre equation, to be discussed in Section 10.6.
 The endpoint conditions require

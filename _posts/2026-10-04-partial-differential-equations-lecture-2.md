@@ -427,6 +427,8 @@ $$
 
 since $$x \longleftrightarrow x + ct$$. Then we obtain
 
+<div class="overflow-auto" markdown="1">
+
 $$
 \begin{align*}
 u(x, t)
@@ -437,6 +439,8 @@ u(x, t)
 &= \frac{1}{2} \left[ \phi(x - ct) + \phi(x + ct) \right] + \frac{1}{2c} \int_{x - ct}^{x + ct} \psi(s) \, ds \tag{: d'Alembert's formula}
 \end{align*}
 $$
+
+</div>
 
 where ($$\ast$$) we used the change of variable $$x - ct + 2cs = \tau \implies ds = \frac{d\tau}{2c}$$
 

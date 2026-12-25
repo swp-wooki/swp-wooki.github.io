@@ -48,6 +48,8 @@ $$
 
 Then, take the derivative with respect to $$\lambda$$:
 
+<div class="overflow-auto" markdown="1">
+
 $$
 \begin{align*}
 \partial_\lambda \varphi_t(\lambda)
@@ -60,6 +62,8 @@ $$
 &= -t\lambda \varphi_t(\lambda).
 \end{align*}
 $$
+
+</div>
 
 Hence, we need to solve the differential equation with the initial condition:
 

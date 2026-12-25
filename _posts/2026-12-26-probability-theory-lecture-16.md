@@ -82,6 +82,8 @@ $$
 
 which proves the first part directly. Hence the first part is result of Fatou's lemma. For the second part, we use Tonelli's theorem to change the order:
 
+<div class="overflow-auto" markdown="1">
+
 $$
 \begin{align*}
 \sum_j \left( \pi_j - \sum_i p(j \mid i) \pi_i \right)
@@ -89,6 +91,8 @@ $$
 &= \sum_j \pi_j - \sum_i \pi_i \sum_j p(j \mid i) = 0
 \end{align*}
 $$
+
+</div>
 
 Since the difference on the LHS are nonnegative, we can conclude that
 
@@ -104,6 +108,8 @@ $$
 
 which is iterated result of the second part. We use the induction on $$n$$. Indeed, the identity holds for $$n = 1$$. If this identity holds for $$n$$, then by Chapman-Kolmogorov equation and Tonelli's theorem, we have
 
+<div class="overflow-auto" markdown="1">
+
 $$
 \begin{align*}
 \sum_i p_{n+1}(j \mid i) \pi_i
@@ -113,6 +119,8 @@ $$
 &= \sum_s p(j \mid s) \pi_s = \pi_j.
 \end{align*}
 $$
+
+</div>
 
 Thus, the identity holds for every $$n \geq 1$$ by induction.
 
@@ -124,6 +132,8 @@ $$
 
 dominated convergence theorem gives
 
+<div class="overflow-auto" markdown="1">
+
 $$
 \begin{align*}
 \pi_j
@@ -133,6 +143,8 @@ $$
 &= \pi_j \sum_i \pi_i.
 \end{align*}
 $$
+
+</div>
 
 If some $$\pi_j > 0$$, then
 
@@ -206,6 +218,8 @@ $$
 
 dominated convergence theorem gives
 
+<div class="overflow-auto" markdown="1">
+
 $$
 \begin{align*}
 \mu_j
@@ -214,6 +228,8 @@ $$
 &= \sum_i \pi_j \mu_i = \pi_j.
 \end{align*}
 $$
+
+</div>
 
 ∎
 
@@ -233,6 +249,8 @@ Under the assumption of Proposition 5.8, if all $$\pi_j = 0$$, no invariant meas
 
 Assume for contradiction that let $$\mu$$ be an invariant measure. Then, the dominated convergence theorem gives
 
+<div class="overflow-auto" markdown="1">
+
 $$
 \begin{align*}
 \mu_j
@@ -241,6 +259,8 @@ $$
 &= \sum_i \pi_j \mu_i = 0 \quad \text{for all } j.
 \end{align*}
 $$
+
+</div>
 
 This contradicts the fact that $$\sum_j \mu_j = 1$$.
 

@@ -192,7 +192,7 @@ Let $$\xi, \zeta \in L^1$$, let $$a, b \in \mathbb{R}$$ and $$\mathcal{H} \subse
 
 <li markdown="1">
 
-(Linearity) $$E(a\xi + b\zeta \vert  \mathcal{G}) = a E(\xi \vert  \mathcal{G}) + b E(\zeta \vert  \mathcal{G})$$ a.s.
+(Linearity) <span class="d-inline-block mw-100 overflow-auto align-middle">$$E(a\xi + b\zeta \vert  \mathcal{G}) = a E(\xi \vert  \mathcal{G}) + b E(\zeta \vert  \mathcal{G})$$</span> a.s.
 
 </li>
 
@@ -224,7 +224,7 @@ $$
 
 <li markdown="1">
 
-(Tower Property) $$E(E(\xi \vert  \mathcal{G}) \vert  \mathcal{H}) = E(\xi \vert  \mathcal{H})$$ a.s.
+(Tower Property) <span class="d-inline-block mw-100 overflow-auto align-middle">$$E(E(\xi \vert  \mathcal{G}) \vert  \mathcal{H}) = E(\xi \vert  \mathcal{H})$$</span> a.s.
 
 </li>
 
@@ -385,7 +385,7 @@ $$
 
 <li value="5" markdown="1">
 
-$$E(E(\xi \vert  \mathcal{G}) \vert  \mathcal{H}) = E(\xi \vert  \mathcal{H})$$ is integrable and $$\mathcal{H}$$-measurable. For every $$A \in \mathcal{H} \subset \mathcal{G}$$, we have
+<span class="d-inline-block mw-100 overflow-auto align-middle">$$E(E(\xi \vert  \mathcal{G}) \vert  \mathcal{H}) = E(\xi \vert  \mathcal{H})$$</span> is integrable and $$\mathcal{H}$$-measurable. For every $$A \in \mathcal{H} \subset \mathcal{G}$$, we have
 
 $$
 \int_{A} E(E(\xi | \mathcal{G}) | \mathcal{H}) dP = \int_{A} E(\xi | \mathcal{G}) dP = \int_{A} \xi dP

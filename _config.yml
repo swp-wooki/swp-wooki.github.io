@@ -15,6 +15,7 @@ footer_text: >
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
 keywords: Seongwook Park, Hanyang University, FINX Lab, optimization, applied mathematics, machine learning
 lang: en # Individual pages can override this for other languages.
+timezone: Asia/Seoul
 icon: HYU_logo_singlecolor.png # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 
 url: https://swp-wooki.github.io # the base hostname & protocol for your site

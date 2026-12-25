@@ -358,7 +358,7 @@ $$
 
 The dyadic grids are nested, so the maxima increase to $$\sup_{s\leq r\leq t}\vert W(r)\vert ^2$$ a.s. By monotone convergence this supremum is integrable. Since $$B_n^2$$ is bounded by four times this supremum, $$E(B_n^2)\to 0$$ by dominated convergence.
 
-Fix $$0<\varepsilon<1$$. For $$\vert D_j\vert \leq\varepsilon$$, the sum of the expected absolute remainders is at most $$C_\lambda\varepsilon\sum_j E(D_j^2)=C_\lambda\varepsilon(t-s)$$. For the other increments, let $$J$$ be the first index with $$\vert D_J\vert >\varepsilon$$, taking $$J=n$$ if there is none. The first such increment contributes at most $$B_n^2$$ to the sum of squares. For each later increment, $$\{J<j\}\in\mathcal{F}_{u_j}$$, so Step 1 gives
+Fix $$0<\varepsilon<1$$. For $$\vert D_j\vert \leq\varepsilon$$, the sum of the expected absolute remainders is at most <span class="d-inline-block mw-100 overflow-auto align-middle">$$C_\lambda\varepsilon\sum_j E(D_j^2)=C_\lambda\varepsilon(t-s)$$</span>. For the other increments, let $$J$$ be the first index with $$\vert D_J\vert >\varepsilon$$, taking $$J=n$$ if there is none. The first such increment contributes at most $$B_n^2$$ to the sum of squares. For each later increment, $$\{J<j\}\in\mathcal{F}_{u_j}$$, so Step 1 gives
 
 $$
 \begin{align*}
