@@ -232,7 +232,7 @@ $$A \subset B \implies P(A) \leq P(B)$$.
 
 <li markdown="1">
 
-(Countable subadditivity) <span class="d-inline-block mw-100 overflow-auto align-middle">$$P\left(\bigcup_{n=1}^{\infty} A_n\right) \leq \sum_{n=1}^{\infty} P(A_n)$$</span>.
+(Countable subadditivity) <span class="lecture-math">$$P\left(\bigcup_{n=1}^{\infty} A_n\right) \leq \sum_{n=1}^{\infty} P(A_n)$$</span>.
 
 </li>
 

@@ -427,7 +427,7 @@ $$
 
 since $$x \longleftrightarrow x + ct$$. Then we obtain
 
-<div class="overflow-auto" markdown="1">
+<div class="lecture-math" markdown="1">
 
 $$
 \begin{align*}

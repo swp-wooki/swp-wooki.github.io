@@ -62,7 +62,7 @@ and since each $$\xi_k^2 \in L^1$$, the sum is in $$L^1$$, so $$\xi_n^* \in L^2$
 
 Use Exercise 1.9, Proposition 4.1, Tonelli's theorem, and Cauchy-Schwarz inequality,
 
-<div class="overflow-auto" markdown="1">
+<div class="lecture-math" markdown="1">
 
 $$
 \begin{align*}

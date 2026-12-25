@@ -112,7 +112,7 @@ We may generalize the Wiener process which do not start from $$0$$, such that
 
 <li markdown="1">
 
-<span class="d-inline-block mw-100 overflow-auto align-middle">$$P_D (t, x, y) = \frac{1}{\sqrt{D\pi t}} e^{-(y - x)^2 / Dt}$$</span>
+<span class="lecture-math">$$P_D (t, x, y) = \frac{1}{\sqrt{D\pi t}} e^{-(y - x)^2 / Dt}$$</span>
 
 </li>
 

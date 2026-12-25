@@ -183,7 +183,7 @@ See Section 10.5 for the details concerning Bessel functions.
 
 For the angular factor, we require
 
-<div class="overflow-auto" markdown="1">
+<div class="lecture-math" markdown="1">
 
 $$
 Y(\theta,\phi)\text{ to have period }2\pi\text{ in }\phi,
@@ -258,7 +258,7 @@ $$
 
 we obtain
 
-<div class="overflow-auto" markdown="1">
+<div class="lecture-math" markdown="1">
 
 $$
 \frac{d}{ds}\left[(1-s^2)\frac{dp}{ds}\right]

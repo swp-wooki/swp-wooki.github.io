@@ -369,7 +369,7 @@ Each $$x(t)$$ with $$x(0)$$ given is called a <strong>characteristic curve</stro
 
 **Example 1.**
 
-<div class="overflow-auto" markdown="1">
+<div class="lecture-math" markdown="1">
 
 $$
 \begin{equation}
@@ -379,7 +379,7 @@ $$
 
 </div>
 
-<div class="overflow-auto" markdown="1">
+<div class="lecture-math" markdown="1">
 
 $$
 \begin{equation}
@@ -397,7 +397,7 @@ $$
 
 Regard $$(x, y)$$ as $$(x, t)$$, then we have
 
-<div class="overflow-auto" markdown="1">
+<div class="lecture-math" markdown="1">
 
 $$
 \begin{equation}
@@ -407,7 +407,7 @@ $$
 
 </div>
 
-<div class="overflow-auto" markdown="1">
+<div class="lecture-math" markdown="1">
 
 $$
 \begin{equation}
@@ -419,7 +419,7 @@ $$
 
 Since the characteristic equation is given by
 
-<div class="overflow-auto" markdown="1">
+<div class="lecture-math" markdown="1">
 
 $$
 \begin{align}
@@ -433,7 +433,7 @@ $$
 
 Therefore, we have
 
-<div class="overflow-auto" markdown="1">
+<div class="lecture-math" markdown="1">
 
 $$
 \begin{align}
@@ -453,7 +453,7 @@ $$
 
 **Example 2.**
 
-<div class="overflow-auto" markdown="1">
+<div class="lecture-math" markdown="1">
 
 $$
 \begin{equation}
@@ -463,7 +463,7 @@ $$
 
 </div>
 
-<div class="overflow-auto" markdown="1">
+<div class="lecture-math" markdown="1">
 
 $$
 \begin{equation}
@@ -481,7 +481,7 @@ $$
 
 Regard $$(x, y) \longleftrightarrow (t, x)$$, then we get
 
-<div class="overflow-auto" markdown="1">
+<div class="lecture-math" markdown="1">
 
 $$
 \begin{equation}
@@ -491,7 +491,7 @@ $$
 
 </div>
 
-<div class="overflow-auto" markdown="1">
+<div class="lecture-math" markdown="1">
 
 $$
 \begin{equation}
@@ -503,7 +503,7 @@ $$
 
 Then characteristic equation is given by
 
-<div class="overflow-auto" markdown="1">
+<div class="lecture-math" markdown="1">
 
 $$
 \begin{align}

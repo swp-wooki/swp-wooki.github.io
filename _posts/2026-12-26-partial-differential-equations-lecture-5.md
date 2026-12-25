@@ -385,7 +385,7 @@ u(x, t)
 \end{align*}
 $$
 
-during the calculation, we used the change of variable $$y = x - cs + ct$$ and $$z = x + ct - 2cs + c\tau$$ and where we define <span class="d-inline-block mw-100 overflow-auto align-middle">$$\Delta = \{(z, \tau) : 0 < \tau < t, \; x - c(t-\tau) < z < x + c(t-\tau)\}$$</span>.
+during the calculation, we used the change of variable $$y = x - cs + ct$$ and $$z = x + ct - 2cs + c\tau$$ and where we define <span class="lecture-math">$$\Delta = \{(z, \tau) : 0 < \tau < t, \; x - c(t-\tau) < z < x + c(t-\tau)\}$$</span>.
 
 ### 3.3 $$L^{\infty}$$-Stability
 

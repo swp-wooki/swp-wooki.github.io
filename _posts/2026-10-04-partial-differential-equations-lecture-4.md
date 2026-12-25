@@ -108,7 +108,7 @@ $$
 
 <strong>Step 1.</strong>  We even look for $$Q(x, t)$$ if the special form
 
-<div class="overflow-auto" markdown="1">
+<div class="lecture-math" markdown="1">
 
 $$
 Q(x, t) = g(p), \quad p = \frac{x}{\sqrt{4kt}}. \tag{$\ast$}
@@ -221,7 +221,7 @@ $$
 
 Therefore, we have
 
-<div class="overflow-auto" markdown="1">
+<div class="lecture-math" markdown="1">
 
 $$
 \begin{align*}
@@ -269,7 +269,7 @@ $$\int_{-\infty}^{\infty} S(x, t) dx = 1$$ for all $$t > 0$$.
 
 <li markdown="1">
 
-<span class="d-inline-block mw-100 overflow-auto align-middle">$$\sup_{t > 0} \int_{-\infty}^{\infty} \vert S(x, t)\vert  dx < \infty$$</span>.
+<span class="lecture-math">$$\sup_{t > 0} \int_{-\infty}^{\infty} \vert S(x, t)\vert  dx < \infty$$</span>.
 
 </li>
 

@@ -208,25 +208,25 @@ Find the smallest $$n \geq 1$$, if noe exists, for which each of the following e
 
 <li markdown="1">
 
-<span class="d-inline-block mw-100 overflow-auto align-middle">$$A = \{\text{the first occurrence of heads in preceeded by no more than 10 tails}\}$$</span>
+<span class="lecture-math">$$A = \{\text{the first occurrence of heads in preceeded by no more than 10 tails}\}$$</span>
 
 </li>
 
 <li markdown="1">
 
-<span class="d-inline-block mw-100 overflow-auto align-middle">$$B = \{\text{there is at least 1 head in the sequence } \xi_1, \xi_2, \ldots\}$$</span>
+<span class="lecture-math">$$B = \{\text{there is at least 1 head in the sequence } \xi_1, \xi_2, \ldots\}$$</span>
 
 </li>
 
 <li markdown="1">
 
-<span class="d-inline-block mw-100 overflow-auto align-middle">$$C = \{\text{the first 100 tosses produce the same outcome}\}$$</span>
+<span class="lecture-math">$$C = \{\text{the first 100 tosses produce the same outcome}\}$$</span>
 
 </li>
 
 <li markdown="1">
 
-<span class="d-inline-block mw-100 overflow-auto align-middle">$$D = \{\text{there are no more than 2 heads and 2 tails among the first 5 tosses}\}$$</span>
+<span class="lecture-math">$$D = \{\text{there are no more than 2 heads and 2 tails among the first 5 tosses}\}$$</span>
 
 </li>
 

@@ -302,7 +302,7 @@ $$
 \end{align*}
 $$
 
-If <span class="d-inline-block mw-100 overflow-auto align-middle">$$u_1, u_2 \in C_1^2(\Omega_T) \cap C(\overline{\Omega_T})$$</span> are two solutions to above IBVP, then
+If <span class="lecture-math">$$u_1, u_2 \in C_1^2(\Omega_T) \cap C(\overline{\Omega_T})$$</span> are two solutions to above IBVP, then
 
 $$
 u_1 \equiv u_2 \quad \text{on } \; \overline{\Omega_T}.
@@ -352,7 +352,7 @@ $$
 
 then
 
-<div class="overflow-auto" markdown="1">
+<div class="lecture-math" markdown="1">
 
 $$
 \int_0^l w^2 \, dx \le \int_0^l w^2(x, 0) \, dx \tag{$\ast$}.

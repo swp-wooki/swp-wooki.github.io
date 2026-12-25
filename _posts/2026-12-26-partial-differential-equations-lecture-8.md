@@ -65,7 +65,7 @@ $$
 
 Therefore, we can get
 
-<div class="overflow-auto" markdown="1">
+<div class="lecture-math" markdown="1">
 
 $$
 \begin{align*}
@@ -221,7 +221,7 @@ $$
 
 **Remark.**
 
-If $$\phi$$ is integrable, that is, <span class="d-inline-block mw-100 overflow-auto align-middle">$$\int\int\int_{\mathbb{R}^3} \vert \phi(x)\vert  dx < \infty$$</span>, then
+If $$\phi$$ is integrable, that is, <span class="lecture-math">$$\int\int\int_{\mathbb{R}^3} \vert \phi(x)\vert  dx < \infty$$</span>, then
 
 $$
 \sup_{x}|u(x, t)| \leq Ct^{-3/2}

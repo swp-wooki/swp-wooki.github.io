@@ -82,7 +82,7 @@ $$
 
 which proves the first part directly. Hence the first part is result of Fatou's lemma. For the second part, we use Tonelli's theorem to change the order:
 
-<div class="overflow-auto" markdown="1">
+<div class="lecture-math" markdown="1">
 
 $$
 \begin{align*}
@@ -108,7 +108,7 @@ $$
 
 which is iterated result of the second part. We use the induction on $$n$$. Indeed, the identity holds for $$n = 1$$. If this identity holds for $$n$$, then by Chapman-Kolmogorov equation and Tonelli's theorem, we have
 
-<div class="overflow-auto" markdown="1">
+<div class="lecture-math" markdown="1">
 
 $$
 \begin{align*}
@@ -132,7 +132,7 @@ $$
 
 dominated convergence theorem gives
 
-<div class="overflow-auto" markdown="1">
+<div class="lecture-math" markdown="1">
 
 $$
 \begin{align*}
@@ -218,7 +218,7 @@ $$
 
 dominated convergence theorem gives
 
-<div class="overflow-auto" markdown="1">
+<div class="lecture-math" markdown="1">
 
 $$
 \begin{align*}
@@ -249,7 +249,7 @@ Under the assumption of Proposition 5.8, if all $$\pi_j = 0$$, no invariant meas
 
 Assume for contradiction that let $$\mu$$ be an invariant measure. Then, the dominated convergence theorem gives
 
-<div class="overflow-auto" markdown="1">
+<div class="lecture-math" markdown="1">
 
 $$
 \begin{align*}

@@ -355,6 +355,15 @@ body > main.container {
     font-size: 0.8rem;
     line-height: 1.7;
   }
+  // MathJax gives numbered equations a minimum width that can exceed the column.
+  .post-content .lecture-math {
+    max-width: 100%;
+    overflow-x: auto;
+  }
+  .post-content span.lecture-math {
+    display: inline-block;
+    vertical-align: middle;
+  }
   .post-content mjx-container[display="true"] {
     overflow-x: auto;
     overflow-y: hidden;

@@ -24,7 +24,7 @@ last_updated: 2026-12-26
 
 The motivation of this chapter is, we wish to solve the following stochastic differential equation:
 
-<div class="overflow-auto" markdown="1">
+<div class="lecture-math" markdown="1">
 
 $$
 dX(t) = X(t)dW(t) \tag{$\ast$}

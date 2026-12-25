@@ -165,7 +165,7 @@ Let $$E=E(x,t)$$ be the electric field created by charged particles $$(\ominus,\
 $$B=B(x,t)$$ be the magnetic field created by moving charged particles.
 In the absence of interference, they satisfy the homogeneous Maxwell equations:
 
-<div class="overflow-auto" markdown="1">
+<div class="lecture-math" markdown="1">
 
 $$
 \begin{align*}
@@ -246,7 +246,7 @@ and similarly for $$B$$.
 
 In the presence of interference, the inhomogeneous Maxwell equations are
 
-<div class="overflow-auto" markdown="1">
+<div class="lecture-math" markdown="1">
 
 $$
 \begin{align*}

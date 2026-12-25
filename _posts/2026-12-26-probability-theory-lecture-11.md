@@ -51,7 +51,7 @@ Kolmogorov's 0-1 law
 **Exercise 4.3.**
 
 $$\xi \in L^1$$ if and only if
-<span class="d-inline-block mw-100 overflow-auto align-middle">$$E\bigl(\vert \xi\vert  \mathbb{1}_{\{\vert \xi\vert  > M\}}\bigr) \to 0$$</span>
+<span class="lecture-math">$$E\bigl(\vert \xi\vert  \mathbb{1}_{\{\vert \xi\vert  > M\}}\bigr) \to 0$$</span>
 as $$M \to \infty$$.
 
 </div>
